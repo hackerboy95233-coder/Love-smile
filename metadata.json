@@ -1,0 +1,6 @@
+{
+  "name": "Love Smile",
+  "description": "Love Smile - Interactive romantic birthday celebration app with customizable love letter, growing heart tree, real-time love counter, and memory album created by Lakshya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
